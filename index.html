@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raju Oman | My First Website</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, "Microsoft YaHei", sans-serif;
+      background: linear-gradient(135deg, #f4f7fb, #eafaf1);
+      color: #1f2937;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 48px 20px;
+    }
+
+    .hero {
+      background: white;
+      border-radius: 24px;
+      padding: 56px 32px;
+      text-align: center;
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+    }
+
+    .hero h1 {
+      margin: 0 0 16px;
+      font-size: 44px;
+    }
+
+    .hero p {
+      margin: 0 auto 24px;
+      max-width: 700px;
+      font-size: 18px;
+      line-height: 1.8;
+      color: #4b5563;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 24px;
+      background: #2563eb;
+      color: white;
+      text-decoration: none;
+      border-radius: 12px;
+      font-size: 16px;
+      transition: 0.2s ease;
+    }
+
+    .btn:hover {
+      opacity: 0.9;
+      transform: translateY(-2px);
+    }
+
+    .section {
+      margin-top: 28px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 18px;
+      padding: 24px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+    }
+
+    .card h2 {
+      margin-top: 0;
+      font-size: 22px;
+    }
+
+    .card p {
+      margin-bottom: 0;
+      color: #4b5563;
+      line-height: 1.7;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 36px;
+      color: #6b7280;
+      font-size: 14px;
+    }
+
+    @media (max-width: 640px) {
+      .hero h1 {
+        font-size: 32px;
+      }
+
+      .hero p {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <section class="hero">
+      <h1>欢迎来到我的主页</h1>
+      <p>
+        你好，我是 Raju Oman。这是我用 GitHub Pages 搭建的第一个网页。
+        以后我可以把个人简介、项目作品、学习记录和联系方式都放在这里。
+      </p>
+      <a class="btn" href="https://github.com/omanraju" target="_blank">访问我的 GitHub</a>
+    </section>
+
+    <section class="section">
+      <div class="card">
+        <h2>关于我</h2>
+        <p>
+          我正在学习 GitHub 和网页搭建，希望一步一步创建属于自己的个人网站。
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>我的项目</h2>
+        <p>
+          这里以后可以展示 Python 代码、小工具、课程作业或者自己的研究项目。
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>联系我</h2>
+        <p>
+          你可以在 GitHub 上找到我，也可以以后把邮箱、社交主页加到这里。
+        </p>
+      </div>
+    </section>
+
+    <footer>
+      © 2026 Raju Oman | Built with GitHub Pages
+    </footer>
+  </div>
+</body>
+</html>
